@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b63">
+  <meta name="description" content="TeleGloris — архив телевизионных заставок, дизайнерских работ, оцифровок с видеокассет и авторских видео.">
+  <title>TeleGloris — телевизионный архив и дизайн</title>
+  <link rel="icon" href="assets/images/telegloris-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" aria-label="TeleGloris — главная">
+        <img src="assets/images/telegloris-logo.png" alt="">
+        <span>TeleGloris</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a class="nav-link active" href="#home">Главная</a>
+        <a class="nav-link" href="#sections">Разделы</a>
+        <a class="nav-link" href="#materials">Материалы</a>
+        <a class="nav-link" href="#about">О проекте</a>
+      </nav>
+      <a class="header-cta" href="#contacts">Связаться <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> НЕЗАВИСИМЫЙ МЕДИААРХИВ</div>
+        <h1>Телевидение.<br><em>Дизайн.</em> История.</h1>
+        <p>Заставки телеканалов и телепередач, авторские дизайнерские работы, оцифровки и видео.</p>
+        <div class="hero-actions">
+          <a class="button button-white" href="#sections">Исследовать проект <span>↗</span></a>
+          <a class="text-link" href="#about">Что такое TeleGloris?</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="screen-card">
+          <div class="screen-top"><span>TELEGLORIS ARCHIVE</span><span>● REC</span></div>
+          <div class="screen-logo"><img src="assets/images/telegloris-logo.png" alt=""></div>
+          <div class="screen-bottom"><span>TV / DESIGN / ARCHIVE</span><b>2026—</b></div>
+        </div>
+        <div class="signal signal-a"></div><div class="signal signal-b"></div><div class="signal signal-c"></div>
+        <span class="art-caption">СОХРАНЯЯ ТВ-ИСТОРИЮ</span>
+      </div>
+      <div class="hero-bottom"><span>01 / DIGITAL COLLECTION</span><span>ЛИЧНЫЙ ПРОЕКТ · НЕ КОММЕРЧЕСКИЙ</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Направления проекта">
+      <div class="ticker-track"><span>ТЕЛЕВИЗИОННЫЕ ЗАСТАВКИ</span><b>✳</b><span>ГРАФИЧЕСКИЙ ДИЗАЙН</span><b>✳</b><span>ВИДЕОАРХИВ</span><b>✳</b><span>ТЕЛЕВИЗИОННЫЕ ЗАСТАВКИ</span><b>✳</b><span>ГРАФИЧЕСКИЙ ДИЗАЙН</span></div>
+    </section>
+
+    <section class="section-wrap" id="sections">
+      <div class="section-heading">
+        <div><div class="eyebrow dark-eyebrow">НАВИГАЦИЯ ПО ПРОЕКТУ / 01</div><h2>Исследуй <span>TeleGloris</span></h2></div>
+        <p>Четыре направления, объединённые интересом к телевидению, визуальной культуре и сохранению архивов.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card card-tv" href="#materials" data-category="idents">
+          <div class="card-visual">
+            <div class="visual-label">TV IDENT / 001</div>
+            <div class="crt"><div class="crt-glow">1</div><div class="crt-scan"></div></div>
+            <span class="visual-index">01</span>
+          </div>
+          <div class="card-content"><div class="card-kicker">АРХИВ · ТЕЛЕВИДЕНИЕ</div><h3>Заставки телеканалов<br>и телепередач</h3><p>Айдентика, эфирная графика, анонсы и телевизионные истории.</p><span class="card-arrow">↗</span></div>
+        </a>
+        <a class="category-card card-design" href="#materials" data-category="design">
+          <div class="card-visual">
+            <div class="visual-label">DESIGN / 002</div>
+            <div class="design-symbol"><span></span><span></span><span></span><span></span></div>
+            <span class="visual-index">02</span>
+          </div>
+          <div class="card-content"><div class="card-kicker">ТВОРЧЕСТВО · ГРАФИКА</div><h3>Дизайнерские<br>работы</h3><p>Логотипы, фирменные стили, концепции и эксперименты.</p><span class="card-arrow">↗</span></div>
+        </a>
+        <a class="category-card card-vhs" href="#materials" data-category="vhs">
+          <div class="card-visual">
+            <div class="visual-label">VIDEO ARCHIVE / 003</div>
+            <div class="vhs"><div class="vhs-reel reel-left"></div><div class="vhs-reel reel-right"></div><div class="vhs-sticker">TELE<br>GLORIS</div></div>
+            <span class="visual-index">03</span>
+          </div>
+          <div class="card-content"><div class="card-kicker">ОЦИФРОВКА · VHS</div><h3>Оцифровки<br>с видеокассет</h3><p>Записи эфира, редкие фрагменты и материалы из видеоархива.</p><span class="card-arrow">↗</span></div>
+        </a>
+        <a class="category-card card-video" href="#materials" data-category="youtube">
+          <div class="card-visual">
+            <div class="visual-label">VIDEO CHANNEL / 004</div>
+            <div class="play-screen"><div class="play-icon">▶</div><span>WATCH / PLAY / REPEAT</span></div>
+            <span class="visual-index">04</span>
+          </div>
+          <div class="card-content"><div class="card-kicker">ВИДЕО · YOUTUBE</div><h3>Видео YouTube-канала</h3><p>Обзоры, реконструкции, наблюдения и новые выпуски.</p><span class="card-arrow">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="latest-section" id="materials">
+      <div class="section-wrap latest-inner">
+        <div class="section-heading">
+          <div><div class="eyebrow">ИЗ КОЛЛЕКЦИИ / 02</div><h2>Последние <span>материалы</span></h2></div>
+          <p>Здесь будут появляться новые публикации, видео и архивные находки.</p>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">＋</div>
+          <div><h3>Коллекция скоро пополнится</h3><p>Добавь сюда первые проекты, заставки или видео — этот блок станет лентой обновлений.</p></div>
+          <span class="empty-tag">COMING SOON</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-mark"><img src="assets/images/telegloris-logo.png" alt="Логотип TeleGloris"></div>
+      <div class="about-copy"><div class="eyebrow dark-eyebrow">О ПРОЕКТЕ / 03</div><h2>Сохраняем визуальную<br><span>историю телевидения.</span></h2><p>TeleGloris — независимый некоммерческий проект о телевизионной графике, дизайне и видеоархивах. Здесь собраны авторские работы и материалы, которыми хочется делиться и которые важно сохранить.</p><a class="button button-blue" href="#contacts">Связаться с проектом <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#home"><img src="assets/images/telegloris-logo.png" alt=""><span>TeleGloris</span></a>
+      <p>Телевидение — это тоже история.<br>Давайте сохраним её вместе.</p>
+      <div class="footer-links"><a href="#sections">Разделы</a><a href="#about">О проекте</a><a href="mailto:hello@telegloris.example">Электронная почта</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> TeleGloris. Некоммерческий проект.</span><span>СДЕЛАНО С ИНТЕРЕСОМ К ТЕЛЕВИДЕНИЮ <b>✳</b></span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

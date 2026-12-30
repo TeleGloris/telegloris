@@ -1,16 +1,26 @@
-## Hi there 👋
+# TeleGloris — главная страница
 
-<!--
-**TeleGloris/telegloris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Статический сайт для GitHub Pages. В проекте нет сборщика и зависимостей.
 
-Here are some ideas to get you started:
+## Файлы
+- `index.html` — разметка главной страницы
+- `style.css` — оформление и адаптация под смартфоны
+- `script.js` — мобильное меню и текущий год
+- `assets/images/telegloris-logo.png` — логотип
+- `assets/fonts/` — шрифты Druk Text Wide Cyrillic
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Публикация через GitHub Pages
+1. Создайте на GitHub репозиторий `telegloris`.
+2. Загрузите в него **всё содержимое** этой папки, а не сам ZIP-файл.
+3. Откройте репозиторий → Settings → Pages.
+4. В разделе Build and deployment выберите `Deploy from a branch`.
+5. Выберите ветку `main` и папку `/ (root)`, нажмите Save.
+6. Через некоторое время GitHub покажет адрес опубликованного сайта.
+
+## Что заменить перед публикацией
+- В `index.html` замените `hello@telegloris.example` на действующий адрес (или удалите ссылку).
+- Добавьте свои ссылки на YouTube и другие площадки, когда будете готовы.
+- Замените демонстрационный блок «Последние материалы» реальными публикациями.
+
+## Важно
+GitHub Pages подходит для статического сайта: HTML, CSS, JavaScript, изображения и шрифты. Для больших видео используйте встраивание с YouTube или другого видеохостинга. Учитывайте авторские права на архивные телевизионные материалы и записи.
