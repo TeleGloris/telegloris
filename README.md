@@ -6,8 +6,8 @@
 - `index.html` — разметка главной страницы
 - `style.css` — оформление и адаптация под смартфоны
 - `script.js` — мобильное меню и текущий год
-- `assets/images/telegloris-logo.png` — логотип
-- `assets/fonts/` — шрифты Druk Text Wide Cyrillic
+- `telegloris-logo.png` — логотип
+- `druk-medium.otf` — шрифты Druk Text Wide Cyrillic
 
 ## Публикация через GitHub Pages
 1. Создайте на GitHub репозиторий `telegloris`.
